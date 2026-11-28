@@ -1,0 +1,19 @@
+RELEASE-v1.0.0.md
+  s_8a1313ae08931e::t_46a135db250a44 10-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8e0f7e4979c0323871bda51609167e261c3a3455",
+  "prompts": {},
+  "sessions": {
+    "s_8a1313ae08931e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21ee1-441a-7073-99e6-2bf5306d782f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lijinhai255 <47961590+lijinhai255@users.noreply.github.com>"
+    }
+  }
+}
